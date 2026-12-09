@@ -9,7 +9,7 @@
         "bkwld/cloner": "^3.15.0",
         "cybercog/laravel-ban": "^4.11",
         "fakerphp/faker": "^1.24.1",
-        "guzzlehttp/guzzle": "^7.11.0",
+        "guzzlehttp/guzzle": "^8.6.0",
         "inertiajs/inertia-laravel": "^3.0",
         "ixudra/curl": "^6.23",
         "laravel/framework": "^13.0",
